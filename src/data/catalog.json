@@ -1,0 +1,22 @@
+[
+  { "title": "Stranger Things", "genres": ["sci-fi", "драма", "триллер"], "vibe": "ностальгический, мистический, командный", "netflix": true, "hbo": false },
+  { "title": "The Crown", "genres": ["драма", "историческая"], "vibe": "элегантный, медитативный", "netflix": true, "hbo": false },
+  { "title": "Succession", "genres": ["драма", "комедия"], "vibe": "циничный, острый, бизнес-интриги", "netflix": false, "hbo": true },
+  { "title": "Euphoria", "genres": ["драма", "романтика"], "vibe": "эстетичный, эмоциональный, неоновый", "netflix": false, "hbo": true },
+  { "title": "Chef's Table", "genres": ["документалка"], "vibe": "медленный, чувственный, гастрономический", "netflix": true, "hbo": false },
+  { "title": "Black Mirror", "genres": ["sci-fi", "триллер", "драма"], "vibe": "тревожный, технологический, философский", "netflix": true, "hbo": false },
+  { "title": "The Last of Us", "genres": ["драма", "триллер", "sci-fi"], "vibe": "пост-апокалиптический, эмоциональный", "netflix": false, "hbo": true },
+  { "title": "Emily in Paris", "genres": ["романтика", "комедия"], "vibe": "лёгкий, гламурный, парижский", "netflix": true, "hbo": false },
+  { "title": "Sex and the City", "genres": ["романтика", "комедия", "драма"], "vibe": "городской, дружеский, fashion", "netflix": false, "hbo": true },
+  { "title": "Ted Lasso", "genres": ["комедия", "драма"], "vibe": "тёплый, вдохновляющий", "netflix": false, "hbo": false },
+  { "title": "Severance", "genres": ["sci-fi", "триллер", "драма"], "vibe": "холодный, минималистичный, загадочный", "netflix": false, "hbo": false },
+  { "title": "Bridgerton", "genres": ["романтика", "драма", "историческая"], "vibe": "эстетичный, страстный, балы", "netflix": true, "hbo": false },
+  { "title": "Westworld", "genres": ["sci-fi", "драма", "триллер"], "vibe": "философский, визуально-эпичный", "netflix": false, "hbo": true },
+  { "title": "Our Planet", "genres": ["документалка"], "vibe": "масштабный, природа, медитативный", "netflix": true, "hbo": false },
+  { "title": "Game of Thrones", "genres": ["драма", "фэнтези", "триллер"], "vibe": "эпичный, политический", "netflix": false, "hbo": true },
+  { "title": "Dark", "genres": ["sci-fi", "триллер", "драма"], "vibe": "мрачный, головоломный, временные петли", "netflix": true, "hbo": false },
+  { "title": "Fleabag", "genres": ["комедия", "драма", "романтика"], "vibe": "ироничный, интимный, breaking-the-fourth-wall", "netflix": false, "hbo": false },
+  { "title": "The White Lotus", "genres": ["драма", "комедия", "триллер"], "vibe": "курортный, ядовито-сатирический", "netflix": false, "hbo": true },
+  { "title": "Money Heist", "genres": ["триллер", "драма"], "vibe": "адреналиновый, стильный", "netflix": true, "hbo": false },
+  { "title": "Friends", "genres": ["комедия", "романтика"], "vibe": "уютный, ностальгический", "netflix": true, "hbo": true }
+]
